@@ -1,0 +1,10 @@
+{
+  "name": "@ricardo-br-it/cold-domain-warmup-spf-dkim-monitor",
+  "version": "1.0.0",
+  "description": "Continuously checks DMARC, SPF, DKIM, and blacklist status with instant remediation alerts.",
+  "main": "index.js",
+  "bin": {
+    "cold-domain-warmup-spf-dkim-monitor": "./index.js"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+name: 'Cold Domain Warmup & SPF/DKIM Monitor'
+description: 'Continuously checks DMARC, SPF, DKIM, and blacklist status with instant remediation alerts.'
+author: 'Ricardo-BR-IT'
+branding:
+  icon: 'zap'
+  color: 'purple'
+inputs:
+  target_payload:
+    description: 'JSON or URL payload to process'
+    required: false
+    default: '{}'
+runs:
+  using: 'node20'
+  main: 'index.js'
